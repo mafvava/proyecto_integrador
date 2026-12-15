@@ -1,0 +1,77 @@
+classDiagram
+    class Sensor {
+      <<abstract>>
+      #pinPrincipal
+      #disponible
+      +iniciar()*
+      +actualizar()*
+      +getValor()*
+      +estaDisponible()
+    }
+    class SensorMAX6675 {
+      -temperaturaC
+      -lecturaValida
+      +iniciar()
+      +actualizar()
+      +getValor()
+      +lecturaCorrecta()
+    }
+    class SensorDHT22 {
+      -temperaturaC
+      -humedad
+      -lecturaValida
+      +iniciar()
+      +actualizar()
+      +getValor()
+      +getTemperatura()
+      +getHumedad()
+    }
+    class Actuador {
+      <<abstract>>
+      #pin
+      #estado
+      +iniciar()*
+      +encender()*
+      +apagar()*
+      +getEstado()
+    }
+    class Relevador {
+      -nivelActivoBajo
+      +iniciar()
+      +encender()
+      +apagar()
+    }
+    class SistemaControl {
+      -calefactor Actuador*
+      -motor Actuador*
+      -ventilador Actuador*
+      +iniciar()
+      +aplicarSalidas()
+      +apagarTodo()
+      +estaEnCondicionSegura()
+    }
+    class ControladorEstacion {
+      -sensores Sensor*[]
+      +iniciar()
+      +actualizar()
+    }
+    class ControladorPuente {
+      +iniciar()
+      +actualizar()
+    }
+    class DashboardHMI {
+      +__init__(root)
+    }
+    class ComunicacionTostador {
+      +conectar(ip)
+      +desconectar()
+      +enviar(comando)
+    }
+
+    Sensor <|-- SensorMAX6675
+    Sensor <|-- SensorDHT22
+    Actuador <|-- Relevador
+    SistemaControl o-- Actuador : referencias base
+    ControladorEstacion o-- Sensor : arreglo de punteros
+    ControladorEstacion --> SistemaControl
+    DashboardHMI *-- ComunicacionTostador

@@ -1,0 +1,226 @@
+{
+  "1": {
+    "name": "secado",
+    "description": "Perfil de tueste claro",
+    "stages": [
+      {
+        "name": "Secado",
+        "temperature": 150,
+        "seconds": 228
+      },
+      {
+        "name": "Desarrollo de color",
+        "temperature": 170,
+        "seconds": 199
+      },
+      {
+        "name": "Desarrollo final",
+        "temperature": 182,
+        "seconds": 143
+      }
+    ]
+  },
+  "2": {
+    "name": "Tueste medio",
+    "description": "Perfil de tueste medio",
+    "stages": [
+      {
+        "name": "Secado",
+        "temperature": 150,
+        "seconds": 252
+      },
+      {
+        "name": "Desarrollo de color",
+        "temperature": 176,
+        "seconds": 220
+      },
+      {
+        "name": "Desarrollo final",
+        "temperature": 186,
+        "seconds": 158
+      }
+    ]
+  },
+  "3": {
+    "name": "secado",
+    "description": "Perfil de tueste oscuro",
+    "stages": [
+      {
+        "name": "Secado",
+        "temperature": 150,
+        "seconds": 276
+      },
+      {
+        "name": "Desarrollo de color",
+        "temperature": 182,
+        "seconds": 241
+      },
+      {
+        "name": "Desarrollo final",
+        "temperature": 189,
+        "seconds": 173
+      }
+    ]
+  },
+  "_tipo_cafe": "Mundo Novo",
+  "Arábica": {
+    "1": {
+      "name": "Secado",
+      "temperature": 150,
+      "seconds": 240
+    },
+    "2": {
+      "name": "Desarrollo de color",
+      "temperature": 175,
+      "seconds": 210
+    },
+    "3": {
+      "name": "Desarrollo final",
+      "temperature": 185,
+      "seconds": 150
+    }
+  },
+  "Robusta": {
+    "1": {
+      "name": "Secado",
+      "temperature": 150,
+      "seconds": 228
+    },
+    "2": {
+      "name": "Desarrollo de color",
+      "temperature": 176,
+      "seconds": 199
+    },
+    "3": {
+      "name": "Desarrollo final",
+      "temperature": 186,
+      "seconds": 143
+    }
+  },
+  "Typica": {
+    "1": {
+      "name": "Secado",
+      "temperature": 150,
+      "seconds": 244
+    },
+    "2": {
+      "name": "Desarrollo de color",
+      "temperature": 174,
+      "seconds": 213
+    },
+    "3": {
+      "name": "Desarrollo final",
+      "temperature": 185,
+      "seconds": 153
+    }
+  },
+  "Bourbon": {
+    "1": {
+      "name": "Secado",
+      "temperature": 150,
+      "seconds": 248
+    },
+    "2": {
+      "name": "Desarrollo de color",
+      "temperature": 175,
+      "seconds": 217
+    },
+    "3": {
+      "name": "Desarrollo final",
+      "temperature": 186,
+      "seconds": 155
+    }
+  },
+  "Caturra": {
+    "1": {
+      "name": "Secado",
+      "temperature": 150,
+      "seconds": 236
+    },
+    "2": {
+      "name": "Desarrollo de color",
+      "temperature": 174,
+      "seconds": 206
+    },
+    "3": {
+      "name": "Desarrollo final",
+      "temperature": 185,
+      "seconds": 148
+    }
+  },
+  "Geisha": {
+    "1": {
+      "name": "Secado",
+      "temperature": 150,
+      "seconds": 232
+    },
+    "2": {
+      "name": "Desarrollo de color",
+      "temperature": 172,
+      "seconds": 203
+    },
+    "3": {
+      "name": "Desarrollo final",
+      "temperature": 183,
+      "seconds": 145
+    }
+  },
+  "Catuaí": {
+    "1": {
+      "name": "Secado",
+      "temperature": 150,
+      "seconds": 240
+    },
+    "2": {
+      "name": "Desarrollo de color",
+      "temperature": 175,
+      "seconds": 210
+    },
+    "3": {
+      "name": "Desarrollo final",
+      "temperature": 185,
+      "seconds": 150
+    }
+  },
+  "Mundo Novo": {
+    "1": {
+      "name": "Secado",
+      "temperature": 150,
+      "seconds": 252
+    },
+    "2": {
+      "name": "Desarrollo de color",
+      "temperature": 176,
+      "seconds": 220
+    },
+    "3": {
+      "name": "Desarrollo final",
+      "temperature": 186,
+      "seconds": 158
+    }
+  },
+  "_enfriamiento": 3,
+  "_etapas_proceso": {
+    "1": [
+      {
+        "name": "Secado",
+        "temperature": 150,
+        "seconds": 252
+      }
+    ],
+    "2": [
+      {
+        "name": "Desarrollo de color",
+        "temperature": 176.0,
+        "seconds": 60
+      }
+    ],
+    "3": [
+      {
+        "name": "Desarrollo final",
+        "temperature": 186.0,
+        "seconds": 60
+      }
+    ]
+  }
+}

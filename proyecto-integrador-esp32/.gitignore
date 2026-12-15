@@ -1,0 +1,31 @@
+# Credenciales y configuracion privada
+**/include/Secrets.h
+**/Secrets.h
+.env
+.env.*
+!.env.example
+
+# PlatformIO
+.pio/
+**/.pio/
+
+# Python
+.venv/
+**/.venv/
+venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Archivos temporales y logs
+*.log
+*.tmp
